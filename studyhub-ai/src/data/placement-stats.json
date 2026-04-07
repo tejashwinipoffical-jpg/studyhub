@@ -1,0 +1,32 @@
+{
+  "total": 215,
+  "placedTotal": 148,
+  "overallRate": "68.8",
+  "byDegree": {
+    "Sci&Tech": {
+      "total": 59,
+      "placed": 41,
+      "rate": "69.5",
+      "avgDegreeP": "68.4",
+      "avgSalary": "314605"
+    },
+    "Comm&Mgmt": {
+      "total": 145,
+      "placed": 102,
+      "rate": "70.3",
+      "avgDegreeP": "66.2",
+      "avgSalary": "278627"
+    },
+    "Others": {
+      "total": 11,
+      "placed": 5,
+      "rate": "45.5",
+      "avgDegreeP": "60.7",
+      "avgSalary": "280400"
+    }
+  },
+  "workexStats": {
+    "withWorkex": "86.5",
+    "withoutWorkex": "59.6"
+  }
+}
